@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="Details"></h1>
+    <button id="btn">showdetails</button>
+
+    <script>
+        const student = { name: "shahin",city: "Gadag",mailid: "shahinhuilgol45@gmail.com" };
+        const btn = document.querySelector("#btn");
+        const details = document.querySelector("#Details");
+        btn.addEventListener("click", () => {
+            details.innerHTML = { Name: ${student.name} <br>,City: ${student.city} <br>,Email: ${student.mailid}};
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <script>
+      let user = {
+        name: "Sneha",
+
+        regularFunction: function () {
+          console.log("Regular:", this.name); // "Sneha"
+        },
+
+        arrowFunction: () => {
+          console.log("Arrow:", this.name);   // undefined
+        }
+      };
+
+      user.regularFunction(); // Regular: Sneha
+      user.arrowFunction();   // Arrow: undefined
+    </script>
+
+  </body>
+</html>

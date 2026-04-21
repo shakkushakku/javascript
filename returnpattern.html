@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2 id="status"></h2>
+
+  <script>
+    const car = { brand: "Tata", model: "Punch", fuel: "CNG" };
+
+    // Destructuring directly in the function parameters
+    const showCarInfo = ({ brand, model }) => {
+      const text = document.querySelector("#status");
+      text.innerText = `You are driving a ${brand} ${model}`;
+    };
+
+    showCarInfo(car);
+  </script>
+</body>
+</html>

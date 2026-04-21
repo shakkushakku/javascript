@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Color Palette</h2>
+  <div id="palette"></div>
+
+  <script>
+    let colors = ["red", "green", "blue", "yellow", "purple"];
+    let palette = document.querySelector("#palette");
+
+    for (let color of colors) {
+      let box = document.createElement("div");
+      box.innerText = color;
+      box.style.backgroundColor = color;
+      box.style.width = "100px";
+      box.style.height = "100px";
+      box.style.margin = "10px";
+      box.style.display = "inline-block";
+      box.style.textAlign = "center";
+      box.style.lineHeight = "100px";
+      box.style.color = "white";
+      box.style.fontWeight = "bold";
+
+      palette.appendChild(box);
+    }
+  </script>
+</body>
+</html>

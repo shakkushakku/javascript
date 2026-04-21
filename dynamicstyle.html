@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <button id="style-btn">Apply Styles</button>
+  <div id="box" style="width: 200px; height: 100px; border: 1px solid black;">
+    Target Box
+  </div>
+
+  <script>
+    const design = {
+      color: "white",
+      bg: "purple",
+      padding: "20px"
+    };
+
+    document.querySelector("#style-btn").addEventListener("click", () => {
+      const box = document.querySelector("#box");
+
+      // Applying object values to styles
+      box.style.color = design.color;
+      box.style.backgroundColor = design.bg;
+      box.style.padding = design.padding;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <script>
+      console.log("1: Start");
+
+      setTimeout(() => {
+        console.log("3: Timeout (runs last)");
+      }, 0);
+
+      console.log("2: End");
+
+      // Output order:
+      // 1: Start
+      // 2: End
+      // 3: Timeout (runs last)
+    </script>
+
+  </body>
+</html>

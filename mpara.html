@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2 id="message">Welcome</h2>
+  <button onclick="updateMessage('Good Morning')">Morning</button>
+  <button onclick="updateMessage('Good Evening')">Evening</button>
+
+  <script>
+    function updateMessage(text) {
+      let heading = document.querySelector("#message");
+      heading.innerText = text;
+    }
+  </script>
+</body>
+</html>

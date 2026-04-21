@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <script>
+      let globalVar = "I'm global";
+
+      if (true) {
+        let blockVar = "I'm in the block";
+        console.log(blockVar);      // Works
+        console.log(globalVar);     // Works
+      }
+
+      console.log(globalVar);       // Works
+      // console.log(blockVar);     // Error: blockVar is not defined
+    </script>
+
+  </body>
+</html>

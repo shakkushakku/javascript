@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <input type="text" id="name-input" placeholder="Enter name">
+  <button id="greet-btn">Greet</button>
+  <h1 id="display">---</h1>
+
+  <script>
+    // Arrow function to format text
+    const formatName = (str) => {
+      return str.charAt(0).toUpperCase() + str.slice(1).toLowerCase();
+    };
+
+    document.querySelector("#greet-btn").addEventListener("click", () => {
+      const rawName = document.querySelector("#name-input").value;
+      const cleanName = formatName(rawName);
+      document.querySelector("#display").innerText = "Hello, " + cleanName;
+    });
+  </script>
+</body>
+</html>

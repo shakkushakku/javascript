@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <button id="show">Show Students</button>
+  <ul id="students"></ul>
+
+  <script>
+    let students = ["Asha", "Ravi", "Neha"];
+    let button = document.querySelector("#show");
+    let list = document.querySelector("#students");
+
+    button.addEventListener("click", function () {
+      // Clear previous content
+      list.innerHTML = "";
+
+      // Rebuild the list
+      for (let student of students) {
+        let li = document.createElement("li");
+        li.innerText = student;
+        list.appendChild(li);
+      }
+    });
+  </script>
+</body>
+</html>

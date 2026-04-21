@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <div id="profile"></div>
+
+  <script>
+    const student = {
+      name: "Sneha",
+      course: "M.Tech",
+      city: "Hubli"
+    };
+
+    const container = document.querySelector("#profile");
+
+    // Using an object to update the UI
+    container.innerHTML = `
+      <h1>${student.name}</h1>
+      <p>Course: ${student.course}</p>
+      <p>Location: ${student.city}</p>
+    `;
+  </script>
+</body>
+</html>

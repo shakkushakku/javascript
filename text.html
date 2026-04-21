@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2 id="message">Hello</h2>
+  <button id="btn">Change Text</button>
+
+  <script>
+    let heading = document.querySelector("#message");
+    let button = document.querySelector("#btn");
+
+    button.addEventListener("click", function () {
+      heading.innerText = "Text Changed Successfully!";
+    });
+  </script>
+</body>
+</html>

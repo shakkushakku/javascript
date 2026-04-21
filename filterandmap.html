@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <ul id="users"></ul>
+
+    <script>
+      let users = [
+        { name: "Arjun", active: true },
+        { name: "Sneha", active: false },
+        { name: "Rahul", active: true }
+      ];
+
+      let activeUsers = users
+        .filter(user => user.active)
+        .map(user => "<li>" + user.name + "</li>");
+
+      document.querySelector("#users").innerHTML = activeUsers.join("");
+    </script>
+
+  </body>
+</html>

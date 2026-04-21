@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <button id="btn">Click Me</button>
+    <p id="count">0</p>
+
+    <script>
+      function createCounter() {
+        let count = 0; // This value is preserved by closure
+
+        return function () {
+          count++;
+          document.querySelector("#count").innerText = count;
+        };
+      }
+
+      let counter = createCounter();
+      document.querySelector("#btn").addEventListener("click", counter);
+    </script>
+
+  </body>
+</html>

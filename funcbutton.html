@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2 id="profile"></h2>
+  <button onclick="showProfile()">Show Profile</button>
+
+  <script>
+    let user = {
+      name: "Sneha",
+      role: "Admin",
+      department: "Engineering"
+    };
+
+    function showProfile() {
+      let { name, role } = user;
+      document.querySelector("#profile").innerText =
+        name + " (" + role + ")";
+    }
+  </script>
+</body>
+</html>

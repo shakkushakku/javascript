@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Product List</h2>
+  <div id="products"></div>
+
+  <script>
+    let products = [
+      { name: "Laptop", price: 50000 },
+      { name: "Mouse", price: 500 },
+      { name: "Keyboard", price: 1500 }
+    ];
+
+    let container = document.querySelector("#products");
+
+    for (let product of products) {
+      let div = document.createElement("div");
+      div.innerText = product.name + " - ₹" + product.price;
+      div.style.padding = "10px";
+      div.style.borderBottom = "1px solid #ccc";
+
+      container.appendChild(div);
+    }
+  </script>
+</body>
+</html>

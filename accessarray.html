@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2 id="last-item"></h2>
+
+  <script>
+    let movies = ["Inception", "Avatar", "Interstellar", "Tenet"];
+
+    // Get last item using length - 1
+    let lastMovie = movies[movies.length - 1];
+
+    document.querySelector("#last-item").innerText =
+      "Latest movie: " + lastMovie;
+  </script>
+</body>
+</html>

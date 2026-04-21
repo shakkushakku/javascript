@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <button id="deposit">Deposit ₹100</button>
+    <button id="check">Check Balance</button>
+
+    <script>
+      function createAccount(initial) {
+        let balance = initial; // Private variable
+
+        return {
+          deposit: function(amount) {
+            balance += amount;
+            alert("Deposited ₹" + amount + ". New balance: ₹" + balance);
+          },
+          getBalance: function() {
+            alert("Current balance: ₹" + balance);
+          }
+        };
+      }
+
+      let account = createAccount(1000);
+
+      document.querySelector("#deposit").addEventListener("click", () => {
+        account.deposit(100);
+      });
+
+      document.querySelector("#check").addEventListener("click", () => {
+        account.getBalance();
+      });
+
+      // Cannot access 'balance' directly - it's protected by closure
+    </script>
+
+  </body>
+</html>

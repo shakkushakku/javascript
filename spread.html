@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <h2 id = "output"></h2>
+
+    <script>
+        let items = ["pen","book"];
+
+        let newItems = [...items,"bag"];
+
+        document.querySelector("#output").innerText = "Original:"
+ + items.join(",") + "| New: " + newItems.join(",");    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2 id="quote"></h2>
+  <button id="next-btn">Next Quote</button>
+
+  <script>
+    let quotes = [
+      "Be yourself",
+      "Stay positive",
+      "Never give up",
+      "Keep learning"
+    ];
+
+    let currentIndex = 0;
+
+    document.querySelector("#next-btn").addEventListener("click", () => {
+      document.querySelector("#quote").innerText = quotes[currentIndex];
+      currentIndex = currentIndex + 1;
+
+      // Reset to start if we reach the end
+      if (currentIndex >= quotes.length) {
+        currentIndex = 0;
+      }
+    });
+  </script>
+</body>
+</html>

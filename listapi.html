@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <h2>Users</h2>
+    <ul id="users"></ul>
+
+    <script>
+      async function loadUsers() {
+        try {
+          let response = await fetch("https://jsonplaceholder.typicode.com/users");
+          let users = await response.json();
+
+          let list = users.map(user => "<li>" + user.name + " - " + user.email + "</li>");
+          document.querySelector("#users").innerHTML = list.join("");
+        } catch (error) {
+          document.querySelector("#users").innerText = "Failed to load data";
+        }
+      }
+
+      loadUsers();
+    </script>
+
+  </body>
+</html>

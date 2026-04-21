@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <input type="text" id="user-input" placeholder="Type your name...">
+  <p id="greeting">Welcome!</p>
+
+  <script>
+    const inputField = document.querySelector("#user-input");
+    const greetingText = document.querySelector("#greeting");
+
+    // 'input' event triggers every time you type a character
+    inputField.addEventListener("input", () => {
+      const name = inputField.value; // Get text from input
+      greetingText.innerText = "Welcome, " + name + "!";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>My Tasks</h2>
+  <div id="tasks"></div>
+
+  <script>
+    let tasks = ["Study JavaScript", "Build a project", "Exercise"];
+    let container = document.querySelector("#tasks");
+
+    for (let task of tasks) {
+      let div = document.createElement("div");
+      div.style.margin = "10px 0";
+
+      let checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+
+      let label = document.createElement("label");
+      label.innerText = " " + task;
+
+      div.appendChild(checkbox);
+      div.appendChild(label);
+      container.appendChild(div);
+    }
+  </script>
+</body>
+</html>

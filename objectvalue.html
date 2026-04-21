@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <p>Current Price: ₹<span id="price-ui">500</span></p>
+  <button id="discount-btn">Apply 10% Discount</button>
+
+  <script>
+    let product = { title: "Watch", price: 500 };
+
+    document.querySelector("#discount-btn").addEventListener("click", () => {
+      // Logic: Update the object property
+      product.price = product.price - (product.price * 0.1);
+
+      // UI: Update the screen
+      document.querySelector("#price-ui").innerText = product.price;
+    });
+  </script>
+</body>
+</html>

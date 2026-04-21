@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Count: <span id="count">0</span></h2>
+  <button onclick="increase()">Increase</button>
+
+  <script>
+    let count = 0;
+
+    function addOne(value) {
+      return value + 1;
+    }
+
+    function increase() {
+      count = addOne(count);
+      document.querySelector("#count").innerText = count;
+    }
+  </script>
+</body>
+</html>

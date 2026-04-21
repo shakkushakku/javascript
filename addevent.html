@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body id="page">
+  <h2>Arrow Function Example</h2>
+  <button id="colorBtn">Change Background</button>
+
+  <script>
+    const changeBackground = () => {
+      document.querySelector("#page").style.backgroundColor = "lightblue";
+    };
+
+    document
+      .querySelector("#colorBtn")
+      .addEventListener("click", changeBackground);
+  </script>
+</body>
+</html>

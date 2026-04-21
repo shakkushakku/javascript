@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1 id="text">Change My Color</h1>
+  <button onclick="applyColor('red')">Red</button>
+  <button onclick="applyColor('green')">Green</button>
+  <button onclick="applyColor('blue')">Blue</button>
+
+  <script>
+    // Reusable function with a 'color' parameter
+    const applyColor = (newColor) => {
+      const heading = document.querySelector("#text");
+      heading.style.color = newColor;
+    };
+  </script>
+</body>
+</html>

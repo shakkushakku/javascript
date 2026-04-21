@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <p id="error-msg"></p>
+
+    <script>
+      async function getBrokenData() {
+        try {
+          let response = await fetch("https://invalid-url-example-12345.com/data");
+          let data = await response.json();
+        } catch (error) {
+          document.querySelector("#error-msg").innerText =
+            "Error: Could not connect to the server.";
+          document.querySelector("#error-msg").style.color = "red";
+        }
+      }
+
+      getBrokenData();
+    </script>
+
+  </body>
+</html>

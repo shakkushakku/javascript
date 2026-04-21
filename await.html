@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <h2 id="message"></h2>
+
+    <script>
+      // Simulate async operation
+      const wait = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+
+      async function loadData() {
+        document.querySelector("#message").innerText = "Loading...";
+        await wait(2000);
+        document.querySelector("#message").innerText = "Data Loaded!";
+      }
+
+      loadData();
+    </script>
+
+  </body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <input type="text" id="search" placeholder="Search products...">
+    <ul id="results"></ul>
+
+    <script>
+      let products = ["Laptop", "Phone", "Tablet", "Monitor", "Keyboard"];
+
+      document.querySelector("#search").addEventListener("input", (e) => {
+        let searchTerm = e.target.value.toLowerCase();
+
+        let filtered = products
+          .filter(product => product.toLowerCase().includes(searchTerm))
+          .map(product => "<li>" + product + "</li>");
+
+        document.querySelector("#results").innerHTML = filtered.join("");
+      });
+    </script>
+
+  </body>
+</html>

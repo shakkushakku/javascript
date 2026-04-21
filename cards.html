@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <h2>Welcome cards</h2>
+    <div id ="container"></div>
+
+    <script>
+        let names = ["sahana","preethi","shree"];
+        let container = document.querySelector("#container");
+
+        for (let name of names){
+            let div =document.createElement("div");
+
+            div.innerText = "Welcome" +  name;
+            div.style.margin = "5px";
+            div.style.border = "1px solid black";
+            div.style.padding = "10px";
+            div.style.backgroundColor = "#f0f0f0";
+
+            container.appendChild(div);
+        }
+    </script>
+</body>
+</html>

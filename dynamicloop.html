@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Student Records</h2>
+  <table border="1" id="student-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+    <tbody id="table-body"></tbody>
+  </table>
+
+  <script>
+    let students = [
+      { name: "Arjun", age: 20, grade: "A" },
+      { name: "Sneha", age: 21, grade: "B" },
+      { name: "Rahul", age: 19, grade: "A" }
+    ];
+
+    let tbody = document.querySelector("#table-body");
+
+    for (let student of students) {
+      let row = document.createElement("tr");
+
+      let nameCell = document.createElement("td");
+      nameCell.innerText = student.name;
+
+      let ageCell = document.createElement("td");
+      ageCell.innerText = student.age;
+
+      let gradeCell = document.createElement("td");
+      gradeCell.innerText = student.grade;
+
+      row.appendChild(nameCell);
+      row.appendChild(ageCell);
+      row.appendChild(gradeCell);
+
+      tbody.appendChild(row);
+    }
+  </script>
+</body>
+</html>

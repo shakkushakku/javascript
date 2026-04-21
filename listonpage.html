@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <h2> My Items</h2>
+    <ul id ="list"></ul>
+
+    <script>
+        let items = ["pen","book","bag"];
+        let list = document.querySelector("#list");
+
+        for (let item of items){
+            let li =document.createElement("li");
+            li.innerText = item;
+            list.appendChild(li);
+        }
+    </script>
+</body>
+</html>

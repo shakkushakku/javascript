@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <ul id="products"></ul>
+
+    <script>
+      let prices = [150, 300, 450, 600];
+
+      let affordable = prices.filter(price => price <= 400);
+
+      let output = affordable.map(p => "<li>₹" + p + "</li>");
+
+      document.querySelector("#products").innerHTML = output.join("");
+    </script>
+
+  </body>
+</html>
